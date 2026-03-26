@@ -1,0 +1,10 @@
+.app {
+  text-align: center;
+  background-color: white;
+  color: black;
+}
+
+.app h1 {
+  margin-bottom: 20px;
+  color: black;
+}
